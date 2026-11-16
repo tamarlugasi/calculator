@@ -9,5 +9,5 @@ def test_divide():
 def test_divide_by_zero():
     assert divide(4, 0) == "you cant divide with 0"
 
-    def mul():
+def test_mul():
     assert mul(3, 5) == 15
