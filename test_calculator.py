@@ -1,3 +1,5 @@
+import pytest
+
 from calculator import add, divide, mul
 
 
@@ -8,7 +10,7 @@ def test_divide():
     assert divide(6, 3) == 2.0
 
 def test_divide_by_zero():
-    with pytest.raise(valueError):
+    with pytest.raises(ValueError):
         divide(4,0)
 
 def test_mul():

@@ -3,7 +3,7 @@ def add(a, b):
 
 def divide(a, b):
     if b == 0:
-        raise valueError("cannot divide by zero")
+        raise ValueError("cannot divide by zero")
     return a / b
 
 def mul(a, b):
