@@ -3,8 +3,10 @@ def add(a, b):
 
 def divide(a, b):
     if b == 0:
-        return "you cant divide with 0"
+        raise valueError("cannot divide by zero")
     return a / b
 
 def mul(a, b):
     return a * b
+
+

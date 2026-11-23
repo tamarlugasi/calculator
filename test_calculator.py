@@ -8,7 +8,8 @@ def test_divide():
     assert divide(6, 3) == 2.0
 
 def test_divide_by_zero():
-    assert divide(4, 0) == "you cant divide with 0"
+    with pytest.raises(valueError):
+        divide(4,0)
 
 def test_mul():
     assert mul(3, 5) == 15
