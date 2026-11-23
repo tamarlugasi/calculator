@@ -21,7 +21,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: run ruff
-        run: ruf check .
+        run: ruff check .
 
       - name: Run tests
         run: pytest
