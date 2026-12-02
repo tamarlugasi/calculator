@@ -1,6 +1,6 @@
 import pytest
 
-from calculator import add, divide, mul
+from calculator import add, divide, mul, substract
 
 
 def test_add():
@@ -15,3 +15,6 @@ def test_divide_by_zero():
 
 def test_mul():
     assert mul(3, 5) == 15
+
+def test_substract():
+    assert substract(8,5) == 3
